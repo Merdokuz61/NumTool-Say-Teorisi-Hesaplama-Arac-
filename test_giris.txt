@@ -1,0 +1,19 @@
+
+#Temel Testler
+GCD 48 18
+POW 2 10 1000
+PRIME 29
+INV 3 11
+PHI 36
+# Hata kontrolleri
+INV 4 8
+PRIME 1
+GCD -5 10
+#Büyük sayılar ve performans testi
+GCD 987654321 123456789
+POW 2 30 1000000007
+PRIME 2147483647
+PHI 1000000007
+CHECK 1234567 1000000007
+# Aynı satırda iki komut:
+GCD 12 8 ; PRIME 7

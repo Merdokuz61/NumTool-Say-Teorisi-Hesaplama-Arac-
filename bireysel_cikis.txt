@@ -1,0 +1,28 @@
+#Not: Burada verilen test değerleri dönem ödevinde verilen değerler dışında da kodun düzgün çalışıp çalışmadığını test etmek için kullanılmıştır.
+GCD 100 75 -> 25
+GCD 1071 462 -> 21
+GCD 0 5 -> 5
+GCD 17 13 -> 1
+POW 3 5 100 -> 43
+POW 5 0 7 -> 1
+POW 7 3 13 -> 5
+PRIME 97 -> YES
+PRIME 100 -> NO
+PRIME 2 -> YES
+PRIME 561 -> NO
+INV 7 26 -> 15
+INV 13 17 -> 4
+INV 6 9 -> ERROR_NO_INVERSE
+PHI 12 -> 4
+PHI 100 -> 40
+PHI 17 -> 16
+CHECK 7 26 -> CORRECT
+CHECK 13 17 -> CORRECT
+CHECK 6 9 -> ERROR_NO_INVERSE
+GCD 56 98 -> 14
+PRIME 53 -> YES
+POW 2 8 256 -> 0
+GCD -3 7 -> ERROR_INVALID_INPUT
+INV 0 11 -> ERROR_INVALID_INPUT
+POW 2 5 0 -> ERROR_INVALID_INPUT
+PRIME -5 -> ERROR_INVALID_INPUT

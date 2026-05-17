@@ -1,0 +1,42 @@
+# Not: Burada verilen test değerleri dönem ödevinde verilen değerler dışında da kodun düzgün çalışıp çalışmadığını test etmek için kullanılmıştır.
+
+# --- GCD testleri ---
+GCD 100 75
+GCD 1071 462
+GCD 0 5
+GCD 17 13
+
+# --- POW testleri ---
+POW 3 5 100
+POW 5 0 7
+POW 7 3 13
+
+# --- PRIME testleri ---
+PRIME 97
+PRIME 100
+PRIME 2
+PRIME 561
+
+# --- INV testleri ---
+INV 7 26
+INV 13 17
+INV 6 9
+
+# --- PHI testleri ---
+PHI 12
+PHI 100
+PHI 17
+
+# --- CHECK testleri ---
+CHECK 7 26
+CHECK 13 17
+CHECK 6 9
+
+# --- Ayni satirda birden fazla komut ---
+GCD 56 98 ; PRIME 53 ; POW 2 8 256
+
+# --- Hatali girdiler ---
+GCD -3 7
+INV 0 11
+POW 2 5 0
+PRIME -5
